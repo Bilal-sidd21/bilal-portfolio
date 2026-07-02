@@ -1,0 +1,179 @@
+/* Browser ki default spacing hata do */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Puri website */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+
+    padding-top:80px;
+}
+
+/* Navbar */
+.navbar{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 80px;
+
+    background: rgba(15, 15, 15, 0.65);
+
+    backdrop-filter: blur(15px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+
+    z-index: 1000;
+}
+
+/* Logo */
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Menu */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+/* Links */
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:0.3s;
+}
+.nav-links a:hover{
+
+    color:#0071e3;
+}
+.primary-btn:hover{
+
+    transform:translateY(-3px);
+
+    transition:0.3s;
+}
+.resume-btn:hover{
+
+    opacity:.8;
+
+    transition:.3s;
+}
+/* Resume Button */
+.resume-btn {
+    text-decoration: none;
+    color: white;
+
+    background: #0071e3;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+}
+/* Hero Section */
+
+.hero{
+    min-height:90vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+}
+
+/* Greeting */
+
+.greeting{
+
+    color:#0071e3;
+
+    font-size:20px;
+
+    margin-bottom:15px;
+}
+
+/* Main Heading */
+
+.hero-title{
+
+    font-size:64px;
+
+    max-width:900px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+}
+
+/* Description */
+
+.hero-description{
+
+    font-size:22px;
+
+    color:#a1a1aa;
+
+    max-width:700px;
+
+    line-height:1.8;
+}
+
+/* Buttons */
+
+.hero-buttons{
+
+    margin-top:40px;
+
+    display:flex;
+
+    gap:20px;
+}
+
+.primary-btn{
+
+    background:#0071e3;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+}
+
+.secondary-btn{
+
+    border:2px solid #0071e3;
+
+    color:#0071e3;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+}
